@@ -2,6 +2,6 @@
 
 ***
 
-Wiki's can easily be added to your **Github ** repository!
+Wiki's can easily be added to your **Github** repository!
 
 This is my personal wiki!
